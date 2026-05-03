@@ -9,5 +9,7 @@ namespace TimeFlow.Web.Data
             : base(options)
         {
         }
+
+        public DbSet<LeaveType> LeaveType { get; set; }
     }
 }
